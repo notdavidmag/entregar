@@ -1,5 +1,3 @@
-# Get Next Line
-
 *Este proyecto ha sido creado como parte del currículo de 42 por damagda.*
 
 ## Descripción
@@ -28,14 +26,6 @@ cc -Wall -Werror -Wextra -D BUFFER_SIZE=42 get_next_line.c get_next_line_utils.c
 
 Puedes cambiar `42` por cualquier valor positivo. Si no se especifica `BUFFER_SIZE`, el valor por defecto definido en el header es `42`.
 
-### Con Makefile
-
-```bash
-make                  # compila con BUFFER_SIZE=42 por defecto
-make BUFFER=1         # compila con BUFFER_SIZE=1
-make fclean           # limpia todos los objetos y el binario
-make re               # recompila desde cero
-```
 
 ### Uso en tu propio código
 
